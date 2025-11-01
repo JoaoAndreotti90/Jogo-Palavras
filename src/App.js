@@ -27,7 +27,7 @@ function App() {
   const[score, setScore] = useState(0)
 
   const pickWordAndCategory = useCallback(() => {
-    const categories = Object.keys(words); // Adicionado ;
+    const categories = Object.keys(words); 
     const category = categories[Math.floor(Math.random() * Object.keys(categories).length)];
 
 
@@ -86,7 +86,7 @@ function App() {
   }, [guesses])
 
   useEffect(()=>{
-    const uniqueLetters = [... new Set (letters)]
+    const uniqueLetters = [...new Set (letters)]
 
     if(guessedLetters.length === uniqueLetters.length){
       setScore((actualScore) => actualScore += 100)
